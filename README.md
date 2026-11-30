@@ -1,6 +1,6 @@
-# Agentic AI — 6-Day Hands-on Course
+# Agentic AI — Hands-on Course
 
-Welcome to the **Agentic AI** hands-on curriculum. Throughout this 6-day course, you will build an intelligent, production-style customer service and booking assistant for **NovaTech Device Repair Lab** — a modern electronics and gadget repair center.
+Welcome to the **Agentic AI** hands-on curriculum. Throughout this course, you build an intelligent, production-style customer service and booking assistant for **NovaTech Device Repair Lab** — a modern electronics and gadget repair center.
 
 ---
 
@@ -14,6 +14,7 @@ Welcome to the **Agentic AI** hands-on curriculum. Throughout this 6-day course,
 | **Day 4** | **Tool-Using Agents** | Pydantic data validation, `@tool` decorators (`get_price`, `is_open`, `log_booking`), tool-calling agent with `create_agent`, execution trace inspection | [`AgenticAI_Day4.ipynb`](Day-4/AgenticAI_Day4.ipynb)<br>[`README_Day4.md`](Day-4/README_Day4.md) |
 | **Day 5** | **Vector Search & Memory (RAG)** | ChromaDB vector store, semantic `search_faq` tool, LangGraph `InMemorySaver` checkpointer for thread-based conversational memory | [`AgenticAI_Day5.ipynb`](Day-5/AgenticAI_Day5.ipynb)<br>[`README_Day5.md`](Day-5/README_Day5.md) |
 | **Day 6** | **Multi-Agent Routing with LangGraph** | Structured Pydantic intent classification, `StateGraph` workflow with conditional routing, specialized sub-agents (`faq_agent`, `booking_agent`), streaming updates | [`AgenticAI_Day6.ipynb`](Day-6/AgenticAI_Day6.ipynb)<br>[`README_Day6.md`](Day-6/README_Day6.md) |
+| **Day 7** | **VS Code, Hand-offs & Owner Approval** | Standalone project structure, virtual environments, agent hand-offs, `interrupt()` human-in-the-loop owner approval, replay side-effect analysis | [`graph.py`](Day-7/graph.py)<br>[`README.md`](Day-7/README.md) |
 
 ---
 
