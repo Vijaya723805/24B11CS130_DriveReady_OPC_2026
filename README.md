@@ -15,6 +15,7 @@ Welcome to the **Agentic AI** hands-on curriculum. Throughout this course, you b
 | **Day 5** | **Vector Search & Memory (RAG)** | ChromaDB vector store, semantic `search_faq` tool, LangGraph `InMemorySaver` checkpointer for thread-based conversational memory | [`AgenticAI_Day5.ipynb`](Day-5/AgenticAI_Day5.ipynb)<br>[`README_Day5.md`](Day-5/README_Day5.md) |
 | **Day 6** | **Multi-Agent Routing with LangGraph** | Structured Pydantic intent classification, `StateGraph` workflow with conditional routing, specialized sub-agents (`faq_agent`, `booking_agent`), streaming updates | [`AgenticAI_Day6.ipynb`](Day-6/AgenticAI_Day6.ipynb)<br>[`README_Day6.md`](Day-6/README_Day6.md) |
 | **Day 7** | **VS Code, Hand-offs & Owner Approval** | Standalone project structure, virtual environments, agent hand-offs, `interrupt()` human-in-the-loop owner approval, replay side-effect analysis | [`graph.py`](Day-7/graph.py)<br>[`README.md`](Day-7/README.md) |
+| **Day 8** | **AI Workforce with a Supervisor** | Role cards, `TeamState` read/write contract, supervisor routing (code rules + structured `Decision`), ChromaDB persistence, `recursion_limit` safety fuse, `team.log` | [`team.py`](Day-8/team.py)<br>[`README.md`](Day-8/README.md) |
 
 ---
 
